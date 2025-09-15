@@ -1,0 +1,40 @@
+.am-anchor {
+  position: absolute;
+  z-index: 50;
+  bottom: 2vmax;
+  left: 2vmax;
+  border: unset;
+  color: #212121;
+  z-index: 1;
+  background: #e8e8e8;
+  font-weight: 1000;
+  text-decoration: none;
+  font-size: 1.11vmax;
+  padding: 0.98vmax 1.63vmax;
+  border-radius: 0.98vmax;
+  box-shadow: 0.26vmax 0.52vmax 1.24vmax -0.2vmax rgba(0, 0, 0, 0.27);
+  transition: all 250ms;
+  overflow: hidden;
+}
+
+.am-anchor::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  background-color: #212121;
+  z-index: -1;
+  border-radius: 0.5vmax;
+  box-shadow: 0.26vmax 0.52vmax 1.24vmax -0.2vmax rgba(0, 0, 0, 0.27);
+  transition: width 250ms;
+}
+
+.am-anchor:hover {
+  color: #e8e8e8;
+}
+
+.am-anchor:hover::before {
+  width: 100%;
+}

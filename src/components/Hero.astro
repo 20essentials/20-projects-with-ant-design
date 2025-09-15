@@ -1,0 +1,59 @@
+---
+import { baseUrl } from '@/utils/functions';
+const logo = baseUrl('/assets/ant-design.svg');
+---
+
+<section class='am-hero'>
+  <h1 class='title'>
+    20 Projects With Ant Design <img src={logo} alt='Logo' class='am-logo' />
+  </h1>
+</section>
+<style>
+  .am-hero {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    pointer-events: none;
+    place-content: center;
+    position: relative;
+  }
+
+  .am-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -12vmin;
+    width: 4.5vmax;
+  }
+
+  .title {
+    font-size: 4vmax;
+    position: relative;
+    font-weight: 300;
+    background: linear-gradient(
+      45deg,
+      #ff6b6b,
+      #4ecdc4,
+      #45b7d1,
+      #96ceb4,
+      #feca57
+    );
+    background-size: 300% 300%;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 4s ease-in-out infinite;
+    text-shadow: 0 0 1.2vmax rgba(255, 255, 255, 0.3);
+  }
+
+  @keyframes gradientShift {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+</style>
